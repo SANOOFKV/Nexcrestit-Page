@@ -1,0 +1,10 @@
+.team-grid-members .team-card-photo img {
+  object-fit: contain;
+  object-position: center center;
+  transform: translateZ(0) scale(0.92);
+  transform-origin: center center;
+}
+
+.team-grid-members .team-card:hover .team-card-photo img {
+  transform: scale(0.94);
+}
