@@ -1,6 +1,7 @@
 import { Link, useLocation } from 'react-router-dom';
 import { Globe, MessageCircle, Share2, Heart } from 'lucide-react';
 import Logo from './Logo';
+import { company } from '../data/company';
 import './Footer.css';
 
 const Footer = () => {
@@ -119,8 +120,8 @@ const Footer = () => {
               <h4>Contact</h4>
               <ul>
                 <li><Link to="/contact">Kozhikode, Kerala, India</Link></li>
-                <li><a href="tel:+919876543210">+91 98765 43210</a></li>
-                <li><a href="mailto:info@nexcrest.com">info@nexcrest.com</a></li>
+                <li><a href={`tel:${company.phone}`}>{company.phoneDisplay}</a></li>
+                <li><a href={`mailto:${company.email}`}>{company.email}</a></li>
               </ul>
             </div>
           </div>

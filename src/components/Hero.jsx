@@ -23,7 +23,7 @@ const Hero = () => {
 
       <div className="hero-content">
         <h1 className="hero-title">
-          Power your<br />
+          Power your <br />
           business through <span className="hero-title-ai">AI</span>
         </h1>
 
@@ -39,7 +39,7 @@ const Hero = () => {
             Get Started
           </Link>
           <Link to="/about" className="hero-btn-learn">
-            Learn More
+            About NexCrest
             <span className="hero-play-icon">
               <Play size={12} fill="currentColor" />
             </span>
@@ -49,9 +49,13 @@ const Hero = () => {
 
       <div className="hero-visual-area">
         <img
-          src={assetUrl('/images/hero-visual.png')}
+          src={assetUrl('/images/hero-visual.webp')}
           alt="Analytics, automation, AI assistant and growth dashboard"
           className="hero-visual-img"
+          width={1600}
+          height={808}
+          fetchPriority="high"
+          decoding="async"
         />
       </div>
 

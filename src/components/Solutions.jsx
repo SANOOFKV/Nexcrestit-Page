@@ -18,7 +18,7 @@ const Solutions = () => {
           <div>
             <div className="section-label">What We Do</div>
             <h2 className="section-title">
-              Solutions for<br />a smarter tomorrow
+              Solutions for <br />a smarter tomorrow
             </h2>
             <p className="section-subtitle">
               From custom software development and website development
@@ -38,9 +38,13 @@ const Solutions = () => {
 
         <div className="solutions-visual-wrap">
           <img
-            src={assetUrl('/images/solutions-visual.png')}
+            src={assetUrl('/images/solutions-visual.webp')}
             alt="Custom software, business products, AI automation, and support solutions"
             className="solutions-visual-img"
+            width={1600}
+            height={577}
+            loading="lazy"
+            decoding="async"
           />
           <div className="solutions-hotspots">
             {hotspots.map((spot) => (

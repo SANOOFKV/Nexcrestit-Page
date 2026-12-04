@@ -99,7 +99,8 @@
   flex-shrink: 0;
 }
 
-.testimonial-author-info h4 {
+.testimonial-author-info h3 {
+  margin: 0;
   font-size: 13px;
   font-weight: 600;
   color: var(--text-primary);

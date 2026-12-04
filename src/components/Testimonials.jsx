@@ -33,7 +33,7 @@ const Testimonials = () => {
           <div>
             <div className="section-label">Testimonials</div>
             <h2 className="section-title">
-              Hear what our<br />clients say about us
+              Hear what our <br />clients say about us
             </h2>
           </div>
           <div className="testimonials-header-right">
@@ -57,7 +57,7 @@ const Testimonials = () => {
                 <div className="testimonial-author">
                   <div className="testimonial-avatar">{testimonial.initials}</div>
                   <div className="testimonial-author-info">
-                    <h4>{testimonial.author}</h4>
+                    <h3>{testimonial.author}</h3>
                     <p>{testimonial.role}</p>
                   </div>
                 </div>

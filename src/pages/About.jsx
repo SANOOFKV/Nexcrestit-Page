@@ -189,8 +189,11 @@ const About = () => {
 
           <div className="about-hero-visual">
             <img
-              src={assetUrl('/images/about-hero-monolith.png?v=3')}
+              src={assetUrl('/images/about-hero-monolith.webp')}
               alt="Nexcrest ideas, systems, and impact"
+              width={864}
+              height={1152}
+              fetchPriority="high"
             />
           </div>
         </div>
@@ -232,7 +235,7 @@ const About = () => {
           </div>
 
           <div className="about-story-media">
-            <img src={assetUrl('/images/about-story-office.jpg')} alt="Nexcrest IT LLP office reception" />
+            <img src={assetUrl('/images/about-story-office.webp')} alt="Nexcrest IT LLP office reception" width={1600} height={900} loading="lazy" decoding="async" />
             <div className="about-story-caption">
               <h3>
                 Turning
@@ -271,7 +274,7 @@ const About = () => {
       <section className="about-why section" id="about-why">
         <div className="container about-why-grid">
           <div className="about-why-media">
-            <img src={assetUrl('/images/about-workspace.jpg')} alt="Nexcrest office interior" />
+            <img src={assetUrl('/images/about-workspace.webp')} alt="Nexcrest office interior" loading="lazy" decoding="async" />
             <div className="about-why-brand">
               <div>
                 <strong>NEXCREST IT LLP</strong>
@@ -427,7 +430,7 @@ const About = () => {
             </button>
             <div className="about-modal-media">
               <img
-                src={assetUrl(modal === 'tour' ? '/images/about-workspace.jpg' : '/images/about-hero-monolith.png?v=3')}
+                src={assetUrl(modal === 'tour' ? '/images/about-workspace.webp' : '/images/about-hero-monolith.webp')}
                 alt=""
               />
             </div>

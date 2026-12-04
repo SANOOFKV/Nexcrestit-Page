@@ -19,7 +19,7 @@ const BuiltForYou = () => {
           <div className="bfy-content">
             <div className="section-label">Why Nexcrest</div>
             <h2 className="section-title">
-              Built for the way<br />you work
+              Built for the way <br />you work
             </h2>
             <p className="section-subtitle">
               We combine technology, industry expertise
@@ -39,12 +39,12 @@ const BuiltForYou = () => {
             </div>
 
             <Link to="/about" className="btn btn-primary" style={{ width: 'fit-content' }}>
-              Learn more
+              About NexCrest
             </Link>
           </div>
 
           <div className="bfy-visual glass-card">
-            <img src={assetUrl('/images/why-visual.png')} alt="" className="bfy-visual-img" />
+            <img src={assetUrl('/images/why-visual.webp')} alt="" className="bfy-visual-img" loading="lazy" decoding="async" />
 
             <div className="bfy-float-tags">
               <span className="bfy-float-tag">SIMPLE</span>

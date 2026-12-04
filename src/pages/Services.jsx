@@ -21,22 +21,22 @@ const customs = [
   {
     title: 'Mobile Application',
     desc: 'Powerful and scalable mobile applications for Android and iOS, tailored to your business needs.',
-    image: assetUrl('/images/custom-mobile.png?v=2'),
+    image: assetUrl('/images/custom-mobile.webp'),
   },
   {
     title: 'Web Application',
     desc: 'Secure, high-performance web applications designed for seamless user experiences.',
-    image: assetUrl('/images/custom-web.png?v=2'),
+    image: assetUrl('/images/custom-web.webp'),
   },
   {
     title: 'ERP System',
     desc: 'Fully customizable ERP solutions to streamline operations and improve productivity.',
-    image: assetUrl('/images/custom-erp.png?v=2'),
+    image: assetUrl('/images/custom-erp.webp'),
   },
   {
     title: 'Customized AI Chatbot',
     desc: 'AI-powered chatbots to enhance customer engagement and automate business processes.',
-    image: assetUrl('/images/custom-ai.png?v=2'),
+    image: assetUrl('/images/custom-ai.webp'),
   },
 ];
 
@@ -49,10 +49,10 @@ const steps = [
 ];
 
 const reasons = [
-  { title: 'Industry-focused solutions', image: assetUrl('/images/why-industry.png') },
-  { title: 'Experienced and passionate team', image: assetUrl('/images/why-team.png') },
-  { title: 'Scalable and secure systems', image: assetUrl('/images/why-secure.png') },
-  { title: 'Long-term partnership', image: assetUrl('/images/why-partnership.png') },
+  { title: 'Industry-focused solutions', image: assetUrl('/images/why-industry.webp') },
+  { title: 'Experienced and passionate team', image: assetUrl('/images/why-team.webp') },
+  { title: 'Scalable and secure systems', image: assetUrl('/images/why-secure.webp') },
+  { title: 'Long-term partnership', image: assetUrl('/images/why-partnership.webp') },
 ];
 
 const useCountUp = (end) => {
@@ -153,7 +153,7 @@ const Services = () => {
           </div>
 
           <div className="svc-hero-visual">
-            <img src={assetUrl('/images/services-hero-monolith.png?v=2')} alt="Solutions that create real impact" />
+            <img src={assetUrl('/images/services-hero-monolith.webp')} alt="Solutions that create real impact" width={1229} height={1280} fetchPriority="high" />
             <div className="svc-hero-pills">
               <span>Automate</span>
               <span>Simplify</span>
@@ -203,7 +203,7 @@ const Services = () => {
             {customs.map((item) => (
               <article className="svc-custom-card" key={item.title}>
                 <div className="svc-custom-visual">
-                  <img src={item.image} alt="" />
+                  <img src={item.image} alt="" width={470} height={354} loading="lazy" decoding="async" />
                 </div>
                 <div className="svc-custom-body">
                   <h3>{item.title}</h3>
@@ -253,7 +253,7 @@ const Services = () => {
           <div className="svc-why-grid">
             {reasons.map((reason) => (
               <article className="svc-why-card" key={reason.title}>
-                <img src={reason.image} alt="" className="svc-why-bg" />
+                <img src={reason.image} alt="" className="svc-why-bg" loading="lazy" decoding="async" />
                 <h3>{reason.title}</h3>
               </article>
             ))}
@@ -302,7 +302,7 @@ const Services = () => {
               <X size={18} />
             </button>
             <div className="svc-modal-media">
-              <img src={assetUrl('/images/services-hero-monolith.png?v=2')} alt="" />
+              <img src={assetUrl('/images/services-hero-monolith.webp')} alt="" />
             </div>
             <div className="svc-modal-body">
               <p className="section-label" id="svc-modal-title">Our Services</p>

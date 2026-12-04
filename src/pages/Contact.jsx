@@ -21,6 +21,7 @@ import {
 } from 'lucide-react';
 import SeoCopy from '../components/SeoCopy';
 import { assetUrl } from '../utils/assetUrl';
+import { company } from '../data/company';
 import './Contact.css';
 
 const highlights = [
@@ -42,14 +43,14 @@ const channels = [
   {
     icon: Phone,
     title: 'Call Us',
-    lines: ['+91 98765 43210', '+91 4935 123456'],
-    href: 'tel:+919876543210',
+    lines: [company.phoneDisplay, '+91 4935 123456'],
+    href: `tel:${company.phone}`,
   },
   {
     icon: Mail,
     title: 'Email Us',
-    lines: ['info@nexcrest.com', 'support@nexcrest.com'],
-    href: 'mailto:info@nexcrest.com',
+    lines: [company.email, company.supportEmail],
+    href: `mailto:${company.email}`,
   },
   {
     icon: MapPin,
@@ -228,10 +229,10 @@ const Contact = () => {
           </div>
 
           <div className="ct-hero-visual">
-            <img src={assetUrl('/images/contact-hero.png')} alt="Let’s connect with Nexcrest" />
+            <img src={assetUrl('/images/contact-hero.webp')} alt="Let’s connect with Nexcrest" width={1280} height={720} fetchPriority="high" />
             <div className="ct-hero-chips">
-              <a href="mailto:info@nexcrest.com"><Mail size={13} /> Email Us</a>
-              <a href="tel:+919876543210"><Phone size={13} /> Call Us</a>
+              <a href={`mailto:${company.email}`}><Mail size={13} /> Email Us</a>
+              <a href={`tel:${company.phone}`}><Phone size={13} /> Call Us</a>
               <a href="https://maps.google.com/?q=Kozhikode,+Kerala" target="_blank" rel="noreferrer">
                 <MapPin size={13} /> Visit Us
               </a>
@@ -240,9 +241,9 @@ const Contact = () => {
               </button>
             </div>
             <div className="ct-hero-side">
-              <p>IDEAS<br />PEOPLE<br />TECHNOLOGY<br />GROWTH</p>
+              <p>IDEAS <br />PEOPLE <br />TECHNOLOGY <br />GROWTH</p>
               <span />
-              <strong>YOUR<br />TECHNOLOGY<br />PARTNER</strong>
+              <strong>YOUR <br />TECHNOLOGY <br />PARTNER</strong>
             </div>
           </div>
         </div>
@@ -497,7 +498,7 @@ const Contact = () => {
               <X size={18} />
             </button>
             <div className="ct-modal-media">
-              <img src={assetUrl('/images/contact-hero.png')} alt="" />
+              <img src={assetUrl('/images/contact-hero.webp')} alt="" />
             </div>
             <div className="ct-modal-body">
               <p className="section-label" id="ct-modal-title">Our Story</p>

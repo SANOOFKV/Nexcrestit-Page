@@ -8,7 +8,7 @@ const Blog = () => {
     tag: 'Business',
     date: 'Sep 12, 2026',
     title: 'How AI is reshaping business operations',
-    image: assetUrl('/images/blog-orb.png'),
+    image: assetUrl('/images/blog-orb.webp'),
   };
 
   const posts = [
@@ -16,13 +16,13 @@ const Blog = () => {
       tag: 'Business',
       date: 'Aug 28, 2026',
       title: 'Choosing the right software for your growing business',
-      image: assetUrl('/images/why-visual.png'),
+      image: assetUrl('/images/why-visual.webp'),
     },
     {
       tag: 'Technology',
       date: 'Aug 10, 2026',
       title: 'Building scalable systems for modern teams',
-      image: assetUrl('/images/blog-orb.png'),
+      image: assetUrl('/images/blog-orb.webp'),
     },
   ];
 
@@ -33,7 +33,7 @@ const Blog = () => {
           <div>
             <div className="section-label">Our Blog</div>
             <h2 className="section-title">
-              Insights, updates<br />and ideas
+              Insights, updates <br />and ideas
             </h2>
           </div>
           <Link to="/about" className="btn-link">
@@ -43,7 +43,7 @@ const Blog = () => {
 
         <div className="blog-layout">
           <Link to="/about" className="glass-card blog-featured">
-            <img src={featured.image} alt="" className="blog-featured-img" />
+            <img src={featured.image} alt="" className="blog-featured-img" loading="lazy" decoding="async" />
             <div className="blog-featured-overlay">
               <div className="blog-card-meta">
                 <span className="blog-card-meta-tag">{featured.tag}</span>
@@ -67,7 +67,7 @@ const Blog = () => {
                   </span>
                 </div>
                 <div className="blog-list-thumb">
-                  <img src={post.image} alt="" />
+                  <img src={post.image} alt="" loading="lazy" decoding="async" />
                 </div>
               </Link>
             ))}
