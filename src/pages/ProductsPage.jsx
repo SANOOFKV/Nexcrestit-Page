@@ -11,7 +11,7 @@ const ProductsPage = () => (
         <div className="section-label">Our Products</div>
         <h1 className="section-title">
           Systems that
-          <br />
+          {' '}<br />
           run the business
         </h1>
         <p className="section-subtitle">

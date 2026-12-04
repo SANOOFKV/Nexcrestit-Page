@@ -188,7 +188,7 @@ const Contact = () => {
             <div className="section-label">Contact Us</div>
             <h1 className="ct-hero-title">
               Let’s Start
-              <br />
+              {' '}<br />
               a <span>Conversation.</span>
             </h1>
             <p className="ct-hero-desc">
@@ -219,7 +219,7 @@ const Contact = () => {
                       <Icon size={18} />
                     </div>
                     <div>
-                      <h3>{item.title}</h3>
+                      <p className="ct-highlight-title">{item.title}</p>
                       <p>{item.desc}</p>
                     </div>
                   </article>
@@ -423,7 +423,7 @@ const Contact = () => {
             <div className="section-label">FAQ</div>
             <h2 className="section-title">
               Frequently
-              <br />
+              {' '}<br />
               Asked Questions
             </h2>
             <p className="ct-main-sub">
@@ -471,7 +471,7 @@ const Contact = () => {
               <div className="section-label">Let’s Start a Conversation</div>
               <h2>
                 Turn your ideas
-                <br />
+                {' '}<br />
                 into real solutions.
               </h2>
             </div>

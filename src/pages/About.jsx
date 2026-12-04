@@ -154,7 +154,7 @@ const About = () => {
             <div className="section-label">About Us</div>
             <h1 className="about-hero-title">
               Technology
-              <br />
+              {' '}<br />
               with a Purpose.
             </h1>
             <p className="about-hero-desc">
@@ -215,7 +215,7 @@ const About = () => {
             <div className="section-label">Our Story</div>
             <h2 className="section-title">
               From an Idea to
-              <br />
+              {' '}<br />
               a Real Impact.
             </h2>
             <p className="section-subtitle">
@@ -239,9 +239,9 @@ const About = () => {
             <div className="about-story-caption">
               <h3>
                 Turning
-                <br />
+                {' '}<br />
                 ideas into
-                <br />
+                {' '}<br />
                 opportunities.
               </h3>
               <p>PEOPLE · IDEAS · TECHNOLOGY</p>
@@ -297,7 +297,7 @@ const About = () => {
             <div className="section-label">Why Choose Nexcrest</div>
             <h2 className="section-title">
               More Than Just
-              <br />
+              {' '}<br />
               a Software Company
             </h2>
             <p className="section-subtitle">
@@ -398,7 +398,7 @@ const About = () => {
           <div className="about-cta">
             <h2>
               Ready to create
-              <br />
+              {' '}<br />
               what’s next?
             </h2>
             <div className="about-cta-right">

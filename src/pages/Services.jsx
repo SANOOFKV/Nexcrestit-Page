@@ -125,9 +125,9 @@ const Services = () => {
             <div className="section-label">Our Services</div>
             <h1 className="svc-hero-title">
               Technology
-              <br />
+              {' '}<br />
               Solutions for
-              <br />
+              {' '}<br />
               a <span>Smarter Tomorrow.</span>
             </h1>
             <p className="svc-hero-desc">
@@ -183,7 +183,7 @@ const Services = () => {
               <div className="section-label">Custom Software Development</div>
               <h2 className="section-title">
                 Tailored Solutions for
-                <br />
+                {' '}<br />
                 Unique Needs
               </h2>
             </div>
@@ -209,7 +209,7 @@ const Services = () => {
                   <h3>{item.title}</h3>
                   <p>{item.desc}</p>
                   <Link to="/contact" className="showcase-link">
-                    Learn more
+                    Ask about {item.title}
                     <span>
                       <ArrowRight size={13} />
                     </span>
@@ -275,7 +275,7 @@ const Services = () => {
               <div className="section-label">Let’s Build Together</div>
               <h2>
                 Turn your ideas
-                <br />
+                {' '}<br />
                 into real solutions.
               </h2>
             </div>

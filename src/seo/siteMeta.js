@@ -24,7 +24,7 @@ const pages = {
       'NexCrest IT LLP is a software company in Kozhikode, Kerala, building custom software, ERP, CRM and AI systems for businesses in India and the UAE.',
   },
   '/team': {
-    title: 'Our Team | NexCrest IT LLP',
+    title: 'Our Team: Software Developers in Kerala | NexCrest IT',
     description:
       'Meet the NexCrest IT team: the developers, designers and engineers building custom software, ERP, CRM and AI solutions from Kerala.',
   },

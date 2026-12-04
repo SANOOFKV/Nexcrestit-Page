@@ -128,7 +128,8 @@
   flex-shrink: 0;
 }
 
-.ct-highlight h3 {
+.ct-highlight .ct-highlight-title {
+  color: var(--text-primary);
   font-size: 13px;
   font-weight: 700;
   margin-bottom: 2px;

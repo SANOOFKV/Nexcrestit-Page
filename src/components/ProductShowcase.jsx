@@ -81,7 +81,14 @@ export const productItems = [
   },
 ];
 
-const ProductShowcase = ({ showHeader = true }) => (
+/**
+ * showHeader: render the section's own H2 heading (home page). On the products
+ * page the page H1 is the heading, so the cards become H2s and the first
+ * image loads eagerly because it is above the fold.
+ */
+const ProductShowcase = ({ showHeader = true }) => {
+  const CardHeading = showHeader ? 'h3' : 'h2';
+  return (
   <section className="showcase section" id="products-section">
     <div className="container">
       {showHeader && (
@@ -90,7 +97,7 @@ const ProductShowcase = ({ showHeader = true }) => (
             <div className="section-label">Our Products</div>
             <h2 className="section-title">
               Systems that
-              <br />
+              {' '}<br />
               <span className="text-accent">run the business</span>
             </h2>
           </div>
@@ -110,7 +117,8 @@ const ProductShowcase = ({ showHeader = true }) => (
       )}
 
       <div className="showcase-grid">
-        {productItems.map((product) => {
+        {productItems.map((product, index) => {
+          const eager = !showHeader && index === 0;
           const cardClass = `product-card${product.comingSoon ? ' is-soon' : ''}`;
           const cardBody = (
             <>
@@ -120,14 +128,15 @@ const ProductShowcase = ({ showHeader = true }) => (
                   alt={product.name}
                   width={1600}
                   height={900}
-                  loading="lazy"
+                  loading={eager ? 'eager' : 'lazy'}
+                  fetchPriority={eager ? 'high' : undefined}
                   decoding="async"
                 />
                 <span className="product-card-tag">{product.tag}</span>
               </div>
               <div className="product-card-body">
                 <p className="product-card-name">{product.name}</p>
-                <h3>{product.title}</h3>
+                <CardHeading>{product.title}</CardHeading>
                 <p className="product-card-desc">{product.desc}</p>
                 <span className="product-card-cta">
                   {product.cta}
@@ -158,6 +167,7 @@ const ProductShowcase = ({ showHeader = true }) => (
       </div>
     </div>
   </section>
-);
+  );
+};
 
 export default ProductShowcase;

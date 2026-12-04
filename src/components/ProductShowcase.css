@@ -151,6 +151,7 @@
   margin-bottom: 8px;
 }
 
+.product-card-body h2,
 .product-card-body h3 {
   font-size: 18px;
   font-weight: 800;
