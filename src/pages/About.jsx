@@ -360,7 +360,7 @@ const About = () => {
           <div className="about-team-grid" ref={teamTrackRef}>
             {team.map((member) => (
               <article className="about-team-card" key={member.name}>
-                <img src={member.photo} alt={member.name} />
+                <img src={member.photo} alt={member.name} loading="lazy" decoding="async" />
                 <div className="about-team-meta">
                   <h3>{member.name}</h3>
                   <p>{member.role}</p>

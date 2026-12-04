@@ -5,7 +5,7 @@ const Logo = ({ className = '', variant = 'split' }) => {
   if (variant === 'lockup') {
     return (
       <Link to="/" className={`brand-logo brand-logo-lockup ${className}`.trim()} aria-label="Nexcrest home">
-        <img src={assetUrl('/images/nexcrest-lockup.png?v=2')} alt="Nexcrest" />
+        <img src={assetUrl('/images/nexcrest-lockup.png?v=2')} alt="Nexcrest" loading="lazy" decoding="async" />
       </Link>
     );
   }

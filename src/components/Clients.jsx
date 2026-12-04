@@ -38,7 +38,12 @@ const Clients = () => {
                 key={`${item.alt}-${index}`}
                 aria-hidden={index >= logos.length}
               >
-                <img src={assetUrl(item.src)} alt={index >= logos.length ? '' : item.alt} />
+                <img
+                  src={assetUrl(item.src)}
+                  alt={index >= logos.length ? '' : item.alt}
+                  loading="lazy"
+                  decoding="async"
+                />
               </div>
             ))}
           </div>
