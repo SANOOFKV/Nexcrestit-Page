@@ -28,10 +28,10 @@ const Hero = () => {
         </h1>
 
         <p className="hero-description">
-          NexCrest IT LLP is a software company in Kerala, Kannur,
-          Kozhikode and India. We build custom software development,
-          websites, mobile apps, ERP, CRM and AI platforms for
-          businesses across India, Dubai and the UAE.
+          NexCrest IT LLP is a software company in Kozhikode, Kerala.
+          We build custom software, websites, mobile apps, ERP, CRM
+          and AI platforms for businesses across India, Dubai and
+          the UAE.
         </p>
 
         <div className="hero-buttons">

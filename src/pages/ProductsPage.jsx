@@ -15,9 +15,9 @@ const ProductsPage = () => (
           run the business
         </h1>
         <p className="section-subtitle">
-          NexCrest Software Solutions — CRM, school ERP, trading ERP,
-          service management and custom business software from an
-          IT company in Kerala.
+          Ready-to-use CRM, HRM, school ERP, trading ERP and service
+          management software, built by NexCrest IT and tailored to
+          the way your business works.
         </p>
       </div>
     </div>

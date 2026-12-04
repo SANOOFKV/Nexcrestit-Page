@@ -23,16 +23,16 @@ const FAQ = () => {
       answer: 'Simply reach out through our contact form or give us a call. We\'ll schedule a free consultation to understand your needs and propose the best solution for your business.',
     },
     {
-      question: 'How to build an ERP system, CRM system or mobile app for business?',
-      answer: 'NexCrest Developers handle custom ERP project development, CRM software development, Flutter app development, website development and AI chatbot development — from Kerala, Kannur and Kozhikode to Dubai and the UAE.',
+      question: 'Can you build an ERP, CRM or mobile app for my business?',
+      answer: 'Yes. We build custom ERP and CRM systems, Flutter mobile apps, websites and AI chatbots, shaped around how your business already works. We work with clients across Kerala and India, and in Dubai and the UAE.',
     },
     {
-      question: 'Can I hire Flutter, Laravel or web developers in Kerala?',
-      answer: 'Yes. Hire software developers in Kerala, hire Flutter app developers in India, hire Laravel developers in Kerala or hire web developers in India. NexCrest is a Flutter development company, Laravel development company and React JS development company based in Kannur and Kozhikode.',
+      question: 'Can I hire developers to work with my team?',
+      answer: 'Yes. Our Flutter, Laravel and React developers can join your project as a dedicated team or take on a complete build from start to finish.',
     },
     {
-      question: 'Do you offer SEO and digital marketing in Kerala?',
-      answer: 'Yes. We work as an SEO company in Kerala and a digital marketing company in Kerala — local SEO, Google ranking services, Google Ads management, Meta Ads management and website SEO optimization for Kannur, Kozhikode and Calicut.',
+      question: 'Do you offer SEO and digital marketing?',
+      answer: 'Yes. We offer technical and local SEO, Google Business Profile optimisation, and Google and Meta ad campaigns, to help your website bring in enquiries.',
     },
   ];
 

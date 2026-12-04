@@ -76,10 +76,9 @@ const Footer = () => {
             <div className="footer-brand">
               <Logo className="footer-logo" variant="lockup" />
               <p className="footer-brand-desc">
-                NexCrest IT LLP is a software company in Kerala,
-                Kannur, Kozhikode, Kochi and India — custom software
-                development, websites, mobile apps, ERP, CRM and AI
-                for Dubai, UAE and the Middle East. nexcrestit.com
+                NexCrest IT LLP builds custom software, websites,
+                mobile apps, ERP, CRM and AI solutions for businesses
+                in India and the Middle East.
               </p>
               <div className="footer-socials">
                 <a href="#" className="footer-social-link" aria-label="Website">

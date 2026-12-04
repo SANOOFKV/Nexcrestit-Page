@@ -220,9 +220,9 @@ const About = () => {
             <p className="section-subtitle">
               NexCrest IT LLP was founded in Kerala with a simple
               belief — that technology should make businesses easier,
-              smarter and more human. NexCrest Kannur and NexCrest
-              Kozhikode now serve India, Kochi, Dubai and the UAE as
-              a trusted software company and technology partner.
+              smarter and more human. Today we are a software company
+              and technology partner for businesses across India and
+              in Dubai and the UAE.
             </p>
             <button
               type="button"

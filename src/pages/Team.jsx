@@ -100,9 +100,9 @@ const Team = () => {
             Meet Our <span>Members</span>
           </h1>
           <p className="team-lead">
-            NexCrest Developers — the leadership and makers behind
-            NexCrest IT Services, custom software development, ERP,
-            CRM and AI solutions from Kerala, Kannur and Kozhikode.
+            The leadership, developers and designers behind
+            NexCrest IT's custom software, ERP, CRM and AI
+            solutions, based in Kerala.
           </p>
         </div>
       </section>

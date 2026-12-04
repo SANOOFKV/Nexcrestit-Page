@@ -131,10 +131,9 @@ const Services = () => {
               a <span>Smarter Tomorrow.</span>
             </h1>
             <p className="svc-hero-desc">
-              NexCrest IT Services cover custom software development,
-              website development, mobile apps, ERP, CRM, AI chatbots
-              and digital transformation for businesses in Kerala,
-              Kannur, Kozhikode, India and Dubai.
+              We design and build custom software, websites, mobile
+              apps, ERP and CRM systems and AI chatbots for businesses
+              in Kerala, across India and in Dubai.
             </p>
             <div className="svc-hero-actions">
               <Link to="/contact" className="svc-hero-cta">
@@ -263,7 +262,7 @@ const Services = () => {
 
       <section className="section seo-copy-wrap">
         <div className="container">
-          <div className="section-label">NexCrest IT Services</div>
+          <div className="section-label">What we do</div>
           <SeoCopy topics={['web', 'mobile', 'ai', 'automation', 'seo', 'tech']} />
         </div>
       </section>
