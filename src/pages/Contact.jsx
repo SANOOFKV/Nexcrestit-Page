@@ -56,7 +56,7 @@ const channels = [
     icon: MapPin,
     title: 'Visit Us',
     lines: ['Kozhikode & Kannur, Kerala, India', 'Also Dubai & UAE'],
-    href: 'https://maps.google.com/?q=Kozhikode,+Kerala,+India',
+    href: company.social.googleBusiness,
   },
   {
     icon: Clock,
@@ -233,7 +233,7 @@ const Contact = () => {
             <div className="ct-hero-chips">
               <a href={`mailto:${company.email}`}><Mail size={13} /> Email Us</a>
               <a href={`tel:${company.phone}`}><Phone size={13} /> Call Us</a>
-              <a href="https://maps.google.com/?q=Kozhikode,+Kerala" target="_blank" rel="noreferrer">
+              <a href={company.social.googleBusiness} target="_blank" rel="noreferrer">
                 <MapPin size={13} /> Visit Us
               </a>
               <button type="button" onClick={scrollToForm}>
@@ -394,7 +394,7 @@ const Contact = () => {
             </p>
             <a
               className="ct-maps-btn"
-              href="https://www.google.com/maps/search/?api=1&query=Nexcrest+IT+LLP+Kozhikode+Kerala"
+              href={company.social.googleBusiness}
               target="_blank"
               rel="noreferrer"
             >

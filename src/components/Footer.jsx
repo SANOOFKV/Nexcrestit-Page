@@ -1,8 +1,23 @@
 import { Link, useLocation } from 'react-router-dom';
-import { Globe, MessageCircle, Share2, Heart } from 'lucide-react';
+import { MapPin } from 'lucide-react';
 import Logo from './Logo';
 import { company } from '../data/company';
 import './Footer.css';
+
+// lucide-react v1 has no brand icons, so these two are inline SVGs.
+const LinkedInIcon = () => (
+  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z" />
+  </svg>
+);
+
+const InstagramIcon = () => (
+  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <rect x="2" y="2" width="20" height="20" rx="5" />
+    <circle cx="12" cy="12" r="4" />
+    <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" />
+  </svg>
+);
 
 const Footer = () => {
   const { pathname } = useLocation();
@@ -81,17 +96,14 @@ const Footer = () => {
                 in India and the Middle East.
               </p>
               <div className="footer-socials">
-                <a href="#" className="footer-social-link" aria-label="Website">
-                  <Globe size={15} />
+                <a href={company.social.linkedin} className="footer-social-link" aria-label="NexCrest IT on LinkedIn" target="_blank" rel="noopener noreferrer">
+                  <LinkedInIcon />
                 </a>
-                <a href="#" className="footer-social-link" aria-label="Chat">
-                  <MessageCircle size={15} />
+                <a href={company.social.instagram} className="footer-social-link" aria-label="NexCrest IT on Instagram" target="_blank" rel="noopener noreferrer">
+                  <InstagramIcon />
                 </a>
-                <a href="#" className="footer-social-link" aria-label="Share">
-                  <Share2 size={15} />
-                </a>
-                <a href="#" className="footer-social-link" aria-label="Instagram">
-                  <Heart size={15} />
+                <a href={company.social.googleBusiness} className="footer-social-link" aria-label="NexCrest IT on Google Maps" target="_blank" rel="noopener noreferrer">
+                  <MapPin size={15} />
                 </a>
               </div>
             </div>

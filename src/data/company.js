@@ -21,6 +21,13 @@ export const company = {
     postalCode: '',
     addressCountry: 'IN',
   },
-  // Add LinkedIn, Instagram, Facebook, Clutch, Google Business Profile URLs here.
-  sameAs: [],
+  // Official profiles: shown in the footer and listed as sameAs in the
+  // Organization structured data. Add Clutch, GoodFirms etc. here when created.
+  social: {
+    linkedin: 'https://www.linkedin.com/company/nexcrestit/',
+    instagram: 'https://www.instagram.com/nexcrest_it/',
+    googleBusiness: 'https://maps.app.goo.gl/X2uQ4hC8pyqv121o9',
+  },
 };
+
+company.sameAs = Object.values(company.social);
