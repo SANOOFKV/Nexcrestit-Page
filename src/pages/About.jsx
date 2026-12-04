@@ -158,10 +158,9 @@ const About = () => {
               with a Purpose.
             </h1>
             <p className="about-hero-desc">
-              At NexCrest IT LLP — NexCrest Technologies and
-              NexCrest Software Solutions — we build intelligent
-              software for businesses in Kerala, Kannur, Kozhikode
-              and India, and for teams in Dubai and the UAE.
+              NexCrest IT LLP builds intelligent software for
+              businesses across Kerala and India, and for teams
+              in Dubai and the UAE.
             </p>
             <div className="about-hero-actions">
               <button
